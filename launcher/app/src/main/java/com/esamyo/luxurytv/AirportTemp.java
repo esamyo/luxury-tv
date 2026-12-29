@@ -7,6 +7,7 @@ import android.graphics.drawable.BitmapDrawable;
 import android.os.Handler;
 import android.os.HandlerThread;
 import android.os.Looper;
+import android.util.Log;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.ImageSpan;
@@ -29,6 +30,7 @@ import java.util.Locale;
  * weather and no network use. The last reading is kept, so it shows at once after a restart.
  */
 final class AirportTemp {
+    private static final String TAG = "AirportTemp";
     private static final long EVERY_MS = 30 * 60_000L;
     private static final long RETRY_MS = 2 * 60_000L;
     /** A kept reading older than this is not shown while a fresh one is on its way. */
@@ -41,6 +43,7 @@ final class AirportTemp {
     private static volatile Runnable onChange;
     private static volatile String value = "";
     private static volatile int kind = WeatherIcon.SUN;
+    private static volatile long okTime;
     private static volatile String metarUrl;
     private static volatile String meteoUrl;
     private static volatile SharedPreferences prefs;
@@ -55,10 +58,11 @@ final class AirportTemp {
             if (v != null) {
                 kind = (Integer) r[0];
                 value = v;
+                okTime = System.currentTimeMillis();
                 SharedPreferences p = prefs;
                 if (p != null) {
                     p.edit().putString("weather_value", v).putInt("weather_kind", kind)
-                            .putLong("weather_time", System.currentTimeMillis()).apply();
+                            .putLong("weather_time", okTime).apply();
                 }
                 MAIN.post(() -> {
                     Runnable cb = onChange;
@@ -96,9 +100,11 @@ final class AirportTemp {
                 : "https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon
                         + "&current=temperature_2m,weather_code,is_day";
         prefs = ctx.getApplicationContext().getSharedPreferences("weather", Context.MODE_PRIVATE);
-        if (value.isEmpty() && System.currentTimeMillis() - prefs.getLong("weather_time", 0) < KEEP_MS) {
+        long stored = prefs.getLong("weather_time", 0);
+        if (value.isEmpty() && System.currentTimeMillis() - stored < KEEP_MS) {
             value = prefs.getString("weather_value", "");
             kind = prefs.getInt("weather_kind", WeatherIcon.SUN);
+            okTime = stored;
         }
     }
 
@@ -132,7 +138,8 @@ final class AirportTemp {
     /** Icon and temperature after the greeting once a reading has arrived, otherwise empty. */
     static CharSequence suffix(TextView tv) {
         String v = value;
-        if (v.isEmpty()) return "";
+        // A reading older than KEEP_MS is never shown: a failed refresh must not leave a stale temperature on screen.
+        if (v.isEmpty() || System.currentTimeMillis() - okTime > KEEP_MS) return "";
         int size = Math.round(tv.getTextSize() * 1.25f);
         Bitmap b = WeatherIcon.draw(kind, size, tv.getCurrentTextColor());
         BitmapDrawable d = new BitmapDrawable(tv.getResources(), b);
@@ -168,13 +175,15 @@ final class AirportTemp {
                 }
             }
             if (best != null) return format(metarIcon(best), best.getDouble("temp"));
-        } catch (Exception ignored) {
+        } catch (Exception e) {
+            Log.w(TAG, "METAR failed: " + e);
         }
         try {
             JSONObject o = new JSONObject(get(meteoUrl)).getJSONObject("current");
             boolean day = o.optInt("is_day", 1) == 1;
             return format(wmoIcon(o.optInt("weather_code", 0), day), o.getDouble("temperature_2m"));
-        } catch (Exception ignored) {
+        } catch (Exception e) {
+            Log.w(TAG, "Open-Meteo failed: " + e);
         }
         return null;
     }

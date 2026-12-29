@@ -71,6 +71,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private WallpaperPlayer wallpaper;
     private GlassView glass;
     private TextView greeting;
+    /** Stable callback so onPause does not stop the weather a running screensaver owns. */
+    private final Runnable weatherChanged = this::updateGreeting;
     private View clockBlock;
     private TextView btnWifi;
     /** The network icon as last set, so a refresh that changes nothing does not lay the top bar out again. */
@@ -413,7 +415,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     protected void onResume() {
         super.onResume();
         AirportTemp.init(this);
-        AirportTemp.start(this::updateGreeting);
+        AirportTemp.start(weatherChanged);
         if (grid.getAdapter() == null) grid.setAdapter(adapter);   // dropped by onTrimMemory
         switch (tileRefresh.onResume(packagesChangedSinceRebuild())) {
             case REBUILD:
@@ -511,7 +513,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     @Override
     protected void onPause() {
         super.onPause();
-        AirportTemp.stop();
+        AirportTemp.stopIfOwner(weatherChanged);
         cancelHoldOk();
         endReorder();   // Home or another app while moving keeps the order so far
         wallpaper.stop();

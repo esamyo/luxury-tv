@@ -3,6 +3,12 @@
 All notable changes to Luxury TV are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-29
+
+### Fixed
+- Weather never shows a stale reading: a value older than the three-hour keep window is hidden when a refresh fails, and the screensaver's weather is no longer stopped by Home pausing.
+- Weather fetch failures are written to logcat (AirportTemp) for diagnosis.
+
 ## [1.0.0] - 2026-11-09
 
 The first public release.
@@ -25,3 +31,4 @@ The first public release.
 - Install, theme and debloat scripts for Windows, macOS and Linux, and a tested debloat list for the Xiaomi TV Box S.
 
 [1.0.0]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.0
+[1.0.1]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.1
