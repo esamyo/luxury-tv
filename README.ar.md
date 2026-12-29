@@ -200,8 +200,8 @@ Luxury TV بدون حسابات ولا إحصائيات ولا إعلانات. �
 
 ## الحقوق والرخصة
 
-© 2026 Esam Aljohani ([esamyo](https://github.com/esamyo)). منشور برخصة [PolyForm Noncommercial 1.0.0](LICENSE):
-مجاني للأفراد والاستخدام غير التجاري، والاستخدام التجاري يحتاج ترخيصًا تجاريًا — تواصل مع Esam Aljohani عبر GitHub
+© 2026 [esamyo](https://github.com/esamyo). منشور برخصة [PolyForm Noncommercial 1.0.0](LICENSE):
+مجاني للأفراد والاستخدام غير التجاري، والاستخدام التجاري يحتاج ترخيصًا تجاريًا — تواصل مع esamyo عبر GitHub
 (https://github.com/esamyo). وأسطر الحقوق وملف [NOTICE](NOTICE.md) يبقيان في كل نسخة وتفرّع.
 
 الإصدارات حتى v1.0.2 صدرت برخصة [MIT](LICENSE-MIT). بدأ Luxury TV من [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack)

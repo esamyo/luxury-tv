@@ -32,6 +32,6 @@ work or network use for people who do not turn them on.
 ## Licence
 
 By contributing you agree that your contribution is licensed under the project's
-[PolyForm Noncommercial License 1.0.0](LICENSE), and you grant Esam Aljohani a perpetual, worldwide, royalty-free
+[PolyForm Noncommercial License 1.0.0](LICENSE), and you grant esamyo a perpetual, worldwide, royalty-free
 right to license your contribution, including under commercial terms. The copyright lines and [NOTICE](NOTICE.md)
 stay as they are.
