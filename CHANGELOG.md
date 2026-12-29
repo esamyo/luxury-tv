@@ -43,7 +43,7 @@ The first public release.
 - Releases built and signed on GitHub, with the APK's SHA-256 and the R8 mapping file attached.
 - Install, theme and debloat scripts for Windows, macOS and Linux, and a tested debloat list for the Xiaomi TV Box S.
 
-[1.0.0]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.0
-[1.0.1]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.1
-[1.0.2]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.2
-[1.0.3]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.3
+[1.0.0]: https://github.com/esamyo/luxury-tv/tree/v1.0.0
+[1.0.1]: https://github.com/esamyo/luxury-tv/tree/v1.0.1
+[1.0.2]: https://github.com/esamyo/luxury-tv/tree/v1.0.2
+[1.0.3]: https://github.com/esamyo/luxury-tv/tree/v1.0.3
