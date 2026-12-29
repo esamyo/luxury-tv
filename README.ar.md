@@ -21,6 +21,9 @@
 
 <p align="center"><img src="docs/media/luxurytv-demo.gif" width="860" alt="Luxury TV أثناء الاستخدام"></p>
 
+<p align="center"><img src="docs/screenshots/tv-real.jpg" width="860" alt="Luxury TV على تلفزيون حقيقي"></p>
+<p align="center"><i>تلفزيون حقيقي في صالة حقيقية — Luxury TV على جهاز Xiaomi TV Box S (الجيل الثالث).</i></p>
+
 | الشاشة الرئيسية | التحديد |
 |---|---|
 | ![الشاشة الرئيسية](docs/screenshots/home.jpg) | ![التحديد](docs/screenshots/focus.jpg) |
@@ -30,10 +33,9 @@
 | ![الشاشة الرئيسية (داكنة)](docs/screenshots/home-dark.jpg) | |
 | **الشاشة الرئيسية (التطبيقات)** | |
 | ![الشاشة الرئيسية (التطبيقات)](docs/screenshots/home-apps.jpg) | |
-| **الشاشة الرئيسية (التلفزيون)** | |
-| ![الشاشة الرئيسية (التلفزيون)](docs/screenshots/tv-real.jpg) | |
 
-<sub>لقطات وفيديو حقيقية من جهاز Xiaomi TV Box S (الجيل الثالث)، بشعارات أضافها صاحب الجهاز لتطبيقاته. Luxury TV لا
+<sub>لقطات مباشرة وفيديو من جهاز Xiaomi TV Box S (الجيل الثالث)، بشعارات أضافها صاحب الجهاز لتطبيقاته.
+الصورة في الأعلى صورة حقيقية للتلفزيون في الصالة. Luxury TV لا
 يأتي بأي شعارات: يعرض كل تطبيق عندك بأيقونته، أو بشعار تضيفه أنت ([الطريقة](docs/custom-logos.md)).
 الفيديو كاملًا: [luxurytv-demo.mp4](docs/media/luxurytv-demo.mp4).</sub>
 

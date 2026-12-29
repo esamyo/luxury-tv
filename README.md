@@ -19,6 +19,9 @@
 
 <p align="center"><img src="docs/media/luxurytv-demo.gif" width="860" alt="Luxury TV in use"></p>
 
+<p align="center"><img src="docs/screenshots/tv-real.jpg" width="860" alt="Luxury TV on a real TV"></p>
+<p align="center"><i>Real TV, real living room — Luxury TV on a Xiaomi TV Box S (3rd gen).</i></p>
+
 | Home | Focus |
 |---|---|
 | ![Home](docs/screenshots/home.jpg) | ![Focus](docs/screenshots/focus.jpg) |
@@ -28,10 +31,9 @@
 | ![Home (dark)](docs/screenshots/home-dark.jpg) | |
 | **Home (apps)** | |
 | ![Home (apps)](docs/screenshots/home-apps.jpg) | |
-| **Home (real TV)** | |
-| ![Home (real TV)](docs/screenshots/tv-real.jpg) | |
 
-<sub>Real screenshots and video from a Xiaomi TV Box S (3rd gen), with logos the owner added for his own apps.
+<sub>Direct screenshots and video from a Xiaomi TV Box S (3rd gen), with logos the owner added for his own apps.
+The photo above is a real photo of the TV in a living room.
 Luxury TV ships no logos: it shows each of your apps with its own icon, or with a logo you add
 ([how](docs/custom-logos.md)). Full video: [luxurytv-demo.mp4](docs/media/luxurytv-demo.mp4).</sub>
 
