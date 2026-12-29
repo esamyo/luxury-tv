@@ -3,6 +3,11 @@
 All notable changes to Luxury TV are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-29
+
+### Fixed
+- An empty latitude, longitude or weather_metar in a pushed theme no longer clears the city built into the APK, so weather keeps updating after a theme is applied.
+
 ## [1.0.1] - 2026-12-29
 
 ### Fixed
@@ -32,3 +37,4 @@ The first public release.
 
 [1.0.0]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.0
 [1.0.1]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.1
+[1.0.2]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.2

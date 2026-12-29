@@ -87,9 +87,13 @@ final class Config {
         String metar = res.getString(R.string.weather_metar);
         JSONObject json = overlay(ctx);
         if (json != null) {
-            lat = json.optString("latitude", lat);
-            lon = json.optString("longitude", lon);
-            metar = json.optString("weather_metar", metar);
+            // An empty value in the theme means "not set": it must not wipe the city built into the APK.
+            String v = json.optString("latitude", "").trim();
+            if (!v.isEmpty()) lat = v;
+            v = json.optString("longitude", "").trim();
+            if (!v.isEmpty()) lon = v;
+            v = json.optString("weather_metar", "").trim();
+            if (!v.isEmpty()) metar = v;
         }
         return new String[]{lat.trim(), lon.trim(), metar.trim()};
     }
