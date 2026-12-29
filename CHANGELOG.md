@@ -3,6 +3,14 @@
 All notable changes to Luxury TV are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] - 2026-12-29
+
+### Changed
+- License: from this release on, Luxury TV is under the [PolyForm Noncommercial License 1.0.0](LICENSE) —
+  free for individuals and noncommercial use; commercial use needs a license from esamyo (see [COMMERCIAL.md](COMMERCIAL.md)).
+  Releases up to v1.0.2 stay under the MIT License.
+- Theme template: removed empty weather keys, with a note that leaving them out uses the city built into the app.
+
 ## [1.0.2] - 2026-12-29
 
 ### Fixed
@@ -38,3 +46,4 @@ The first public release.
 [1.0.0]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.0
 [1.0.1]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.1
 [1.0.2]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.2
+[1.0.3]: https://github.com/esamyo/luxury-tv/releases/tag/v1.0.3
