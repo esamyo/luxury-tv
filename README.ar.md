@@ -28,6 +28,8 @@
 | ![نقل تطبيق](docs/screenshots/move.jpg) | ![شاشة التوقف](docs/screenshots/screensaver-day.jpg) |
 | **الشاشة الرئيسية (داكنة)** | |
 | ![الشاشة الرئيسية (داكنة)](docs/screenshots/home-dark.jpg) | |
+| **الشاشة الرئيسية (التطبيقات)** | |
+| ![الشاشة الرئيسية (التطبيقات)](docs/screenshots/home-apps.jpg) | |
 
 <sub>لقطات وفيديو حقيقية من جهاز Xiaomi TV Box S (الجيل الثالث)، بشعارات أضافها صاحب الجهاز لتطبيقاته. Luxury TV لا
 يأتي بأي شعارات: يعرض كل تطبيق عندك بأيقونته، أو بشعار تضيفه أنت ([الطريقة](docs/custom-logos.md)).
