@@ -203,10 +203,10 @@ in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits and license
 
-© 2026 [esamyo](https://github.com/esamyo). Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE):
-free for individuals and noncommercial use. Commercial use requires a commercial license — contact esamyo
+© 2026 [esamyo](https://github.com/esamyo). Luxury TV is free and open source for individuals under the
+[PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a commercial license — contact esamyo
 through GitHub (https://github.com/esamyo). The copyright lines and [NOTICE](NOTICE.md) must stay in every copy and fork.
 
-Releases up to v1.0.2 were published under the [MIT License](LICENSE-MIT). Luxury TV started from
+Luxury TV started from
 [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack) (MIT, see LICENSE-MIT). The Vazirmatn typeface is under
 the SIL Open Font License 1.1 (`launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`).

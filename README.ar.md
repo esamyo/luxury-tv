@@ -200,11 +200,11 @@ Luxury TV بدون حسابات ولا إحصائيات ولا إعلانات. �
 
 ## الحقوق والرخصة
 
-© 2026 [esamyo](https://github.com/esamyo). منشور برخصة [PolyForm Noncommercial 1.0.0](LICENSE):
-مجاني للأفراد والاستخدام غير التجاري، والاستخدام التجاري يحتاج ترخيصًا تجاريًا — تواصل مع esamyo عبر GitHub
+© 2026 [esamyo](https://github.com/esamyo). Luxury TV مجاني ومفتوح المصدر للأفراد تحت رخصة
+[PolyForm Noncommercial 1.0.0](LICENSE)، والاستخدام التجاري يحتاج ترخيصًا تجاريًا — تواصل معنا عبر GitHub
 (https://github.com/esamyo). وأسطر الحقوق وملف [NOTICE](NOTICE.md) يبقيان في كل نسخة وتفرّع.
 
-الإصدارات حتى v1.0.2 صدرت برخصة [MIT](LICENSE-MIT). بدأ Luxury TV من [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack)
+بدأ Luxury TV من [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack)
 (MIT، انظر LICENSE-MIT). وخط Vazirmatn برخصة
 SIL Open Font License 1.1 (`launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`).
 

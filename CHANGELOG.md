@@ -6,9 +6,8 @@ All notable changes to Luxury TV are listed here. The format follows
 ## [1.0.3] - 2026-12-29
 
 ### Changed
-- License: from this release on, Luxury TV is under the [PolyForm Noncommercial License 1.0.0](LICENSE) —
-  free for individuals and noncommercial use; commercial use needs a license from esamyo (see [COMMERCIAL.md](COMMERCIAL.md)).
-  Releases up to v1.0.2 stay under the MIT License.
+- License: Luxury TV is free and open source for individuals under the [PolyForm Noncommercial License 1.0.0](LICENSE);
+  commercial use needs a license from esamyo (see [COMMERCIAL.md](COMMERCIAL.md)).
 - Theme template: removed empty weather keys, with a note that leaving them out uses the city built into the app.
 
 ## [1.0.2] - 2026-12-29
