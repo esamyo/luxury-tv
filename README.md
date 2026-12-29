@@ -24,6 +24,8 @@
 | ![Home](docs/screenshots/home.jpg) | ![Focus](docs/screenshots/focus.jpg) |
 | **Moving an app** | **Screensaver** |
 | ![Moving an app](docs/screenshots/move.jpg) | ![Screensaver](docs/screenshots/screensaver-day.jpg) |
+| **Home (dark)** | |
+| ![Home (dark)](docs/screenshots/home-dark.jpg) | |
 
 <sub>Real screenshots and video from a Xiaomi TV Box S (3rd gen), with logos the owner added for his own apps.
 Luxury TV ships no logos: it shows each of your apps with its own icon, or with a logo you add
