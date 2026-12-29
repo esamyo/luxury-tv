@@ -123,7 +123,7 @@ Every key is optional.
 | Key | What it does | Example |
 |---|---|---|
 | `locale` | The launcher's language. Empty follows the TV | `"ar-SA-u-nu-latn"` (Arabic with Western digits) |
-| `latitude`, `longitude` | Your city: weather from its nearest airport, and the screensaver's sunrise and sunset. Empty: no weather and no network use | `"51.51"`, `"-0.13"` |
+| `latitude`, `longitude` | Your city: weather from its nearest airport, and the screensaver's sunrise and sunset. Leave the key out to keep the app's built-in value; with neither set there is no weather and no network use | `"51.51"`, `"-0.13"` |
 | `weather_metar` | One particular airport (ICAO code) instead of the nearest | `"EGLL"` |
 | `dock_apps` | Apps on the main row, by package name, in order | `["org.videolan.vlc"]` |
 | `hidden_apps` | Apps never shown on Home | `["com.example.tvguide"]` |

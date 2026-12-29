@@ -11,7 +11,8 @@ Run with `adb shell <command>` after installing Luxury TV and the debloat list.
 - Your city: time, date and greeting follow the TV's time zone (Settings → System → Date & time). For the
   temperature, set your city's `latitude` / `longitude` in the theme's `config.json` (or in `config.xml` when you
   build): the nearest airport is used by itself.
-  `weather_metar` (e.g. `EGLL` London, `KJFK` New York) picks one particular airport instead. Then push the theme again
+  `weather_metar` (e.g. `EGLL` London, `KJFK` New York) picks one particular airport instead. Leave the keys out to keep
+  the app's built-in values. Then push the theme again
   (`tools/theme.sh`) or rebuild.
 
 ---
@@ -48,7 +49,8 @@ Run with `adb shell <command>` after installing Luxury TV and the debloat list.
 - **درجة الحرارة**: ضع إحداثيات مدينتك في `latitude` و `longitude` في ملف الثيم `themes/luxury/config.json`
   (أو في `config.xml` إذا تبني من المصدر)،
   فتأخذ الواجهة قراءة أقرب مطار لمدينتك تلقائيًا. إذا تبغى مطارًا معيّنًا ضع رمزه في `weather_metar`
-  (مثال: الرياض `OERK`، جدة `OEJN`، المدينة `OEMA`، دبي `OMDB`، القاهرة `HECA`، الكويت `OKBK`). ثم أعد إرسال الثيم (`tools\theme.ps1`) أو أعد البناء.
+  (مثال: الرياض `OERK`، جدة `OEJN`، المدينة `OEMA`، دبي `OMDB`، القاهرة `HECA`، الكويت `OKBK`). اترك المفاتيح خارج ملف الثيم
+  ليُستخدم ما في التطبيق. ثم أعد إرسال الثيم (`tools\theme.ps1`) أو أعد البناء.
 - **التحية** تتبع لغة الواجهة ووقت بلدك: «صباح الخير» من الفجر إلى الظهر و«مساء الخير» بعده، وكل لغة بأوقاتها.
 
 </div>
