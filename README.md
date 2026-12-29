@@ -28,6 +28,8 @@
 | ![Home (dark)](docs/screenshots/home-dark.jpg) | |
 | **Home (apps)** | |
 | ![Home (apps)](docs/screenshots/home-apps.jpg) | |
+| **Home (real TV)** | |
+| ![Home (real TV)](docs/screenshots/tv-real.jpg) | |
 
 <sub>Real screenshots and video from a Xiaomi TV Box S (3rd gen), with logos the owner added for his own apps.
 Luxury TV ships no logos: it shows each of your apps with its own icon, or with a logo you add
