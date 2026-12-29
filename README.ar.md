@@ -14,7 +14,7 @@
   <a href="https://github.com/esamyo/luxury-tv/releases"><img src="https://img.shields.io/github/downloads/esamyo/luxury-tv/total?color=black" alt="التنزيلات"></a>
   <img src="https://img.shields.io/badge/Android%20TV-8.0%2B-black" alt="Android TV 8.0 فأحدث">
   <img src="https://img.shields.io/badge/APK-0.32%20MB-black" alt="الحجم 0.32 ميجابايت">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="رخصة MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-black" alt="رخصة PolyForm Noncommercial 1.0.0"></a>
 </p>
 
 <p align="center">العربية · <a href="README.md">English</a></p>
@@ -200,10 +200,12 @@ Luxury TV بدون حسابات ولا إحصائيات ولا إعلانات. �
 
 ## الحقوق والرخصة
 
-© 2026 [esamyo](https://github.com/esamyo) (عصام). منشور برخصة [MIT](LICENSE)، وأسطر الحقوق وملف [NOTICE](NOTICE.md)
-يبقيان في كل نسخة وتفرّع.
+© 2026 Esam Aljohani ([esamyo](https://github.com/esamyo)). منشور برخصة [PolyForm Noncommercial 1.0.0](LICENSE):
+مجاني للأفراد والاستخدام غير التجاري، والاستخدام التجاري يحتاج ترخيصًا تجاريًا — تواصل مع Esam Aljohani عبر GitHub
+(https://github.com/esamyo). وأسطر الحقوق وملف [NOTICE](NOTICE.md) يبقيان في كل نسخة وتفرّع.
 
-بدأ Luxury TV من [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack) (MIT). وخط Vazirmatn برخصة
+الإصدارات حتى v1.0.2 صدرت برخصة [MIT](LICENSE-MIT). بدأ Luxury TV من [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack)
+(MIT، انظر LICENSE-MIT). وخط Vazirmatn برخصة
 SIL Open Font License 1.1 (`launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`).
 
 </div>

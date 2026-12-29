@@ -1,6 +1,6 @@
 /*
  * Luxury TV
- * Copyright (c) 2026 esamyo (Esam). MIT License, see LICENSE and NOTICE.md.
+ * Copyright (c) 2026 esamyo (Esam). PolyForm Noncommercial License 1.0.0, see LICENSE and NOTICE.md.
  * This notice must stay in every copy and modified version.
  */
 package com.esamyo.luxurytv;

@@ -10,7 +10,11 @@ nearest-airport weather, the Vazirmatn setup, and the Luxury TV icon and banner.
 **This notice and the copyright lines in [LICENSE](LICENSE) must stay in every copy, fork and modified version of this
 project. Do not remove or change them.**
 
+Luxury TV releases up to v1.0.2 were published under the MIT License (see [LICENSE-MIT](LICENSE-MIT)).
+From the next release, the project is licensed under the PolyForm Noncommercial License 1.0.0: free for individuals
+and noncommercial use; commercial use needs a commercial license from Esam Aljohani (https://github.com/esamyo).
+
 Third-party parts, each under its own licence (kept as their licences require):
 - The launcher base comes from [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack), MIT License,
-  copyright (c) 2026 Gathin (see LICENSE). Luxury TV keeps only the parts it uses.
+  copyright (c) 2026 Gathin (see LICENSE-MIT). Luxury TV keeps only the parts it uses.
 - Vazirmatn typeface: SIL Open Font License 1.1, `launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`.

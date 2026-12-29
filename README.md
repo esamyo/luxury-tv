@@ -12,7 +12,7 @@
   <a href="https://github.com/esamyo/luxury-tv/releases"><img src="https://img.shields.io/github/downloads/esamyo/luxury-tv/total?color=black" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Android%20TV-8.0%2B-black" alt="Android TV 8.0+">
   <img src="https://img.shields.io/badge/APK-0.32%20MB-black" alt="APK size 0.32 MB">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-black" alt="PolyForm Noncommercial License 1.0.0"></a>
 </p>
 
 <p align="center"><a href="README.ar.md">العربية</a> · English</p>
@@ -203,8 +203,10 @@ in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits and license
 
-© 2026 [esamyo](https://github.com/esamyo) (Esam). Released under the [MIT License](LICENSE); the copyright lines and
-[NOTICE](NOTICE.md) must stay in every copy and fork.
+© 2026 Esam Aljohani ([esamyo](https://github.com/esamyo)). Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE):
+free for individuals and noncommercial use. Commercial use requires a commercial license — contact Esam Aljohani
+through GitHub (https://github.com/esamyo). The copyright lines and [NOTICE](NOTICE.md) must stay in every copy and fork.
 
-Luxury TV started from [Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack) (MIT). The Vazirmatn typeface
-is under the SIL Open Font License 1.1 (`launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`).
+Releases up to v1.0.2 were published under the [MIT License](LICENSE-MIT). Luxury TV started from
+[Gathin23/tv-vibehack](https://github.com/Gathin23/tv-vibehack) (MIT, see LICENSE-MIT). The Vazirmatn typeface is under
+the SIL Open Font License 1.1 (`launcher/FONT-LICENSE-VAZIRMATN-OFL.txt`).
